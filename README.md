@@ -54,7 +54,7 @@ I bring your vision to life with **clean code** and **professional execution**.
 
 ### 📫 Connect With Me  
 
-🌐 **Website:** [alltypestutorials.com](https://alltypestutorials.com) | [hikmatullahsiraj.tech](https://hikmatullahsiraj.tech)  
+🌐 **Website:** [alltypestutorials.com](https://alltypestutorials.com) | [hikmatullahsiraj.com](https://hikmatullahsiraj.com)  
 💼 **LinkedIn:** [linkedin.com/in/hikmatullah-siraj-52154323a](https://www.linkedin.com/in/hikmatullah-siraj-52154323a/)  
 📘 **Facebook:** [facebook.com/EngHikmatullahSiraj](https://www.facebook.com/EngHikmatullahSiraj)  
 🎥 **YouTube:** [@hikmatullahsiraj5574](https://www.youtube.com/@hikmatullahsiraj5574)  
